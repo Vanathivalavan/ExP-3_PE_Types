@@ -31,5 +31,4 @@ Procedure:
 Thus, the four prompt engineering techniques were successfully designed and executed for the selected customer support chatbot use case. The generated responses were evaluated based on relevance, clarity, completeness, readability and usefulness.
 
 
-# Result: Thus the Prompts were exected succcessfully.
 
